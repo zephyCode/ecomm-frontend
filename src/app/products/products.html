@@ -1,1 +1,6 @@
-<p>products works!</p>
+<div class="products-grid">
+  <app-product-card 
+    *ngFor="let item of data"
+    [data]="item">
+  </app-product-card>
+</div>
