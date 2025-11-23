@@ -1,0 +1,19 @@
+<nav class="container">
+  <img class="logo" src="ecom-logo.png" alt="logo" />
+
+  <ul class="links-list" [class.open]="menuOpen">
+    <li class="links-list_item" >
+      <a 
+        routerLink={{item.path}}
+        *ngFor="let item of items"
+        routerLinkActive="active-link"
+        [routerLinkActiveOptions]="{exact: true}"
+      >
+        {{item.name}}
+      </a>
+    </li>
+  </ul>
+
+  <button class="login-btn" routerLink="/auth">Login</button>
+  <div class="menu-icon" (click)="menuOpen = !menuOpen">☰</div>
+</nav>
